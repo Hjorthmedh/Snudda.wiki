@@ -7,3 +7,21 @@ pip install -e .[dev]
 ```
 
 This will install our package with all of the extra dependencies that a package developer might need such as the tools to generate our documentation or to test or format the code.
+
+You can now be a proud user of snudda:
+
+```
+cd $HOME
+snudda create my-snudda-project
+cd my-snudda-project
+
+simName=tinySim
+snudda init $simName --size 1760000
+snudda init $simName --size 10 --overwrite #00
+snudda place $simName
+snudda detect $simName --volumeID Striatum
+snudda prune $simName
+cp -a config/input-tinytest-v5.json $simName/input.json
+snudda input $simName --input $simName/input.json --time 1.0
+snudda simulate $simName --time 0.1
+```
