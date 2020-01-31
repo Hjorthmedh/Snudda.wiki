@@ -25,3 +25,8 @@ cp -a config/input-tinytest-v5.json $simName/input.json
 snudda input $simName --input $simName/input.json --time 1.0
 snudda simulate $simName --time 0.1
 ```
+
+To instead run the simulation in parallel replace the last line above with:
+```
+mpiexec -n 12 -map-by socket:OVERSUBSCRIBE snudda simulate $simName --time 1.0
+```
