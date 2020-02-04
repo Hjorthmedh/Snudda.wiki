@@ -17,7 +17,7 @@ cd my-snudda-project
 
 simName=tinySim
 snudda init $simName --size 1760000
-snudda init $simName --size 10 --overwrite #00
+snudda init $simName --size 10 --overwrite 
 snudda place $simName
 snudda detect $simName --volumeID Striatum
 snudda prune $simName
