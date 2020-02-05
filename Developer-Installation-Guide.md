@@ -27,7 +27,16 @@ nrnivmodl mechanisms/
 snudda simulate $simName --time 0.1
 ```
 
-To instead run the simulation in parallel replace the last line above with:
+If you want to run the touch detection or pruning in parallel, then you need to do the following before running snudda. The sleep command is just to make sure the ipcluster has time to setup the environment before snudda starts. If you have a big machine you might need to increase this delay.
+```
+export IPYTHONDIR="`pwd`/.ipython"
+export IPYTHON_PROFILE=Snudda_LOCAL
+
+ipcluster start -n 12 --profile=$IPYTHON_PROFILE --ip=127.0.0.1&
+sleep 20
+```
+
+To run the simulation in parallel call snudda simulate through mpiexec
 ```
 mpiexec -n 12 -map-by socket:OVERSUBSCRIBE snudda simulate $simName --time 1.0
 ```
