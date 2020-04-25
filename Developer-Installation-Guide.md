@@ -40,3 +40,9 @@ To run the simulation in parallel call snudda simulate through mpiexec
 ```
 mpiexec -n 12 -map-by socket:OVERSUBSCRIBE snudda simulate $simName --time 1.0
 ```
+
+If you want to setup Snudda to run on a super computer, there is an example for how to run it on Tegner at KTH. You will need to adapt it to your own favourite cluster.
+```
+Tegner_setup_installation.sh
+sbatch Tegner_runSnudda.job
+```
