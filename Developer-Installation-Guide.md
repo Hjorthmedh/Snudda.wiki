@@ -39,6 +39,8 @@ sleep 20
 You also need to add the parameter --parallel to snudda when running place, detect, prune and input.
 
 ```
+snudda init $simName --size 10000
+
 snudda place $simName --parallel
 snudda detect $simName --volumeID Striatum --parallel
 snudda prune $simName --parallel
