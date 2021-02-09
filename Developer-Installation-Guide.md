@@ -36,6 +36,16 @@ ipcluster start -n 12 --profile=$IPYTHON_PROFILE --ip=127.0.0.1&
 sleep 20
 ```
 
+You also need to add the parameter --parallel to snudda when running place, detect, prune and input.
+
+```
+snudda place $simName --parallel
+snudda detect $simName --volumeID Striatum --parallel
+snudda prune $simName --parallel
+
+snudda input $simName --input $simName/input.json --time 1.0 --parallel
+```
+
 To run the simulation in parallel call snudda simulate through mpiexec
 ```
 mpiexec -n 12 -map-by socket:OVERSUBSCRIBE snudda simulate $simName --time 1.0
