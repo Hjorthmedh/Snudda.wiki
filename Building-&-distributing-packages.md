@@ -19,3 +19,12 @@ To upload it to PyPI, use `twine`
 ```
 twine upload dist/<distribution-file.whl>
 ```
+
+
+Bonus tip:
+
+To upgrade all packages in python:
+
+```
+pip3 list --outdated --format=freeze | grep -v '^\-e' | cut -d = -f 1  | xargs -n1 pip3 install -U
+```
