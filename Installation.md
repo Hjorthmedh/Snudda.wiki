@@ -1,5 +1,3 @@
-Welcome to the Snudda wiki!
-
 To install Snudda:
 
 ```
