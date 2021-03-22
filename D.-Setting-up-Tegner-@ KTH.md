@@ -1,6 +1,6 @@
 Download Miniconda from https://docs.conda.io/en/latest/miniconda.html
 
-```wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh````
+```wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh```
 
 Make the file executable: ```chmod u+x Miniconda3-latest-Linux-x86_64.sh```
 
