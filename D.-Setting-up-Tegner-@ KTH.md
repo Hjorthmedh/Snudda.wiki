@@ -24,17 +24,7 @@ Run the installation script:
 
 When asked for installation location, make sure to put Miniconda on the csf filesystem, e.g: ```/cfs/klemming/nobackup/h/hjorth/miniconda3-tegner```
 
-Make sure this is in your .bashrc:
-
-```
-export PATH="/cfs/klemming/nobackup/h/hjorth/miniconda3-tegner/bin:$PATH"
-```
-
-For me the ```.bashrc``` files does not seem to execute, so I manually run:
-
-```
-eval "$(/cfs/klemming/nobackup/h/hjorth/miniconda3-tegner/bin/conda shell.bash hook)"
-```
+On Tegner ```.bashrc``` is not run, instead they use ```.profile```. So you need to copy setup commands from ```.bashrc```to ```.profile```.
 
 Start conda environment
 ```
