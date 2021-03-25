@@ -26,6 +26,20 @@ When asked for installation location, make sure to put Miniconda on the csf file
 
 On Tegner ```.bashrc``` is not run, instead they use ```.profile```. So you need to copy setup commands from ```.bashrc```to ```.profile```.
 
+Text in ```.profile```
+```
+if [ $? -eq 0 ]; then
+    eval "$__conda_setup"
+else
+    if [ -f "$L/miniconda3/etc/profile.d/conda.sh" ]; then
+        . "$L/miniconda3/etc/profile.d/conda.sh"
+    else
+        export PATH="$L/miniconda3/bin:$PATH"
+    fi
+fi
+unset __conda_setup
+```
+
 Start conda environment
 ```
 conda activate
