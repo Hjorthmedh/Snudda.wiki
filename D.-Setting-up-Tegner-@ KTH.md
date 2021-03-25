@@ -26,6 +26,11 @@ When asked for installation location, make sure to put Miniconda on the csf file
 
 On Tegner ```.bashrc``` is not run, instead they use ```.profile```. So you need to copy setup commands from ```.bashrc```to ```.profile```. Alternative, just paste the following into your ```.profile``` file:
 ```
+module load snic-env
+L=/cfs/klemming/nobackup/${USER:0:1}/$USER/local/$SNIC_RESOURCE
+
+__conda_setup="$('$L/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+
 if [ $? -eq 0 ]; then
     eval "$__conda_setup"
 else
