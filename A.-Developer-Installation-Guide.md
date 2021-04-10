@@ -12,7 +12,7 @@ You can now be a proud user of snudda:
 
 ```
 cd $HOME
-snudda create my-snudda-project
+mkdir my-snudda-project
 cd my-snudda-project
 
 simName=tinySim
