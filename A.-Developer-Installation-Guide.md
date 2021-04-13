@@ -21,7 +21,7 @@ snudda init $simName --size 10 --overwrite
 snudda place $simName
 snudda detect $simName --volumeID Striatum
 snudda prune $simName
-cp -a data/config/input-tinytest-v8.json $simName/input.json
+cp -a data/input_config/input-tinytest-v8.json $simName/input.json
 snudda input $simName --input $simName/input.json --time 1.0
 nrnivmodl data/cellspecs-var/mechanisms
 snudda simulate $simName --time 0.1
