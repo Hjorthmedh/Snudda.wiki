@@ -9,7 +9,7 @@ Since git does not work on the compute nodes, first manually download Neuron:
 ```
 mkdir /cfs/klemming/nobackup/${USER:0:1}/$USER/local/beskow/build
 cd /cfs/klemming/nobackup/${USER:0:1}/$USER/local/beskow/build
-git clone https://github.com/neuronsimulator/nrn -b 7.8.2
+git clone https://github.com/neuronsimulator/nrn -b 8.0.0
 ```
 
 Then run:
