@@ -11,7 +11,7 @@ git clone git@github.com:Hjorthmedh/Snudda.git
 
 In the ```Snudda/examples/parallel``` folder there is a script ```Miniconda_install.sh```, run it.
 
-To generate a test network, run 
+To generate a test network, in the ```Snudda/examples/parallel``` folder run:
 
 ```
 sbatch Tegner_runSnudda.job
