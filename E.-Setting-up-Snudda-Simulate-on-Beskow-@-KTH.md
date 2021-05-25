@@ -13,9 +13,22 @@ git clone https://github.com/neuronsimulator/nrn -b 8.0.0
 popd
 ```
 
-Then run:
+To compile NEURON run:
 
 ```
-sbatch ./Beskow_install.sh
+sbatch Beskow_install.sh
+```
+
+Compile your favourite mechanisms:
+
+```
+ln -s /cfs/klemming/nobackup/"${USER:0:1}"/$USER/Snudda/data/neurons/mechanisms
+nrnivmodl 
+```
+
+Then to run a Snudda simulation:
+
+```
+sbatch Beskow_simulate.job
 ```
 
