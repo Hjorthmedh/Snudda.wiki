@@ -19,7 +19,7 @@ sbatch Tegner_runSnudda.job
 
 You can check the queueing of your job using 
 
-```squeue -u <yourusername>````
+```squeue -u <yourusername>```
 
 When the job starts, Snudda log files will appear after a few minutes here:
 
