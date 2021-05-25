@@ -23,7 +23,7 @@ You can check the queueing of your job using
 
 When the job starts, Snudda log files will appear after a few minutes here:
 
-```ls -lrt ../../networks/TegnerNetwork/log````
+```ls -lrt ../../networks/TegnerNetwork/log```
 
 You can also find slurm log files in the ```Snudda/examples/parallel/save/``` folder
 
