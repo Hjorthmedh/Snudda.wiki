@@ -22,7 +22,7 @@ Run the installation script:
 ./Miniconda3-latest-Linux-x86_64.sh
 ```
 
-When asked for installation location, make sure to put Miniconda on the csf filesystem, e.g: ```/cfs/klemming/nobackup/h/hjorth/local/tegner/miniconda3```
+When asked for installation location, make sure to put Miniconda on the csf filesystem, e.g: ```/cfs/klemming/nobackup/${USER:0:1}/$USER/local/tegner/miniconda3```
 
 On Tegner ```.bashrc``` is not run, instead they use ```.profile```. So you need to copy setup commands from ```.bashrc```to ```.profile```. Alternative, just paste the following into your ```.profile``` file:
 ```
