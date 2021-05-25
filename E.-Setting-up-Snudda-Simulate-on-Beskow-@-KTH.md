@@ -22,7 +22,7 @@ sbatch Beskow_install.sh
 Setup a symbolic link to your favourite mechanisms from the ```Snudda/examples/parallel```directory:
 
 ```
-ln -s /cfs/klemming/nobackup/"${USER:0:1}"/$USER/Snudda/data/neurons/mechanisms
+ln -s /cfs/klemming/nobackup/"${USER:0:1}"/$USER/Snudda/snudda/data/neurons/mechanisms
 ```
 
 Then to run a Snudda simulation:
