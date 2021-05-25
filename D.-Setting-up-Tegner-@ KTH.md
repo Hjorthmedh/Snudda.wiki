@@ -11,6 +11,12 @@ git clone git@github.com:Hjorthmedh/Snudda.git
 
 In the ```Snudda/examples/parallel``` folder there is a script ```Miniconda_install.sh```, run it.
 
+To generate a test network, run 
+
+```
+sbatch Tegner_runSnudda.job
+```
+
 If you for some reason want to start the conda environment on the local login node:
 ```
 source activate_miniconda.sh
