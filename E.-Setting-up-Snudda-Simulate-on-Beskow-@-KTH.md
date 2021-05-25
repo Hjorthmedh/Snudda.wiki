@@ -15,5 +15,7 @@ popd
 
 Then run:
 
-```./Beskow_install.sh```
+```
+sbatch ./Beskow_install.sh
+```
 
