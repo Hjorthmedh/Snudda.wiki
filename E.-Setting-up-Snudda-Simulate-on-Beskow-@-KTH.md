@@ -23,7 +23,7 @@ Compile your favourite mechanisms:
 
 ```
 ln -s /cfs/klemming/nobackup/"${USER:0:1}"/$USER/Snudda/data/neurons/mechanisms
-nrnivmodl 
+nrnivmodl mechanisms
 ```
 
 Then to run a Snudda simulation:
