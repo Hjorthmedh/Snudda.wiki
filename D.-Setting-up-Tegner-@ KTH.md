@@ -6,13 +6,13 @@ ssh -X -o GSSAPIDelegateCredentials=yes -o GSSAPIKeyExchange=yes -o GSSAPIAuthen
 
 Get the latest version of Snudda:
 ```
-git clone git@github.com:Hjorthmedh/Snudda.git
+git clone https://github.com/Hjorthmedh/Snudda.git
 ```
 
 or
 
 ```
-git clone https://github.com/Hjorthmedh/Snudda.git
+git clone git@github.com:Hjorthmedh/Snudda.git
 ```
 
 In the ```Snudda/examples/parallel``` folder there is a script ```Miniconda_install.sh```, run it.
