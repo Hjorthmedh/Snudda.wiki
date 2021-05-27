@@ -17,7 +17,7 @@ git clone git@github.com:Hjorthmedh/Snudda.git
 
 In the ```Snudda/examples/parallel``` folder run 
 ```
-Miniconda_install.sh
+Tegner_install.
 ```
 
 ## Test your Snudda installation on Tegner
