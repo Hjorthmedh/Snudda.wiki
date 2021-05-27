@@ -1,8 +1,5 @@
 First create your miniconda environment on Beskow:
 
-In ```Snudda/examples/parallel``` run:
-
-```./Miniconda_install.sh```
 
 Since git does not work on the compute nodes, first manually download Neuron:
 
@@ -13,7 +10,7 @@ git clone https://github.com/neuronsimulator/nrn -b 8.0.0
 popd
 ```
 
-To compile NEURON run:
+Then to install Snudda and to compile NEURON run:
 
 ```
 sbatch Beskow_install.sh
