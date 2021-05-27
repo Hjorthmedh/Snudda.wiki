@@ -17,7 +17,7 @@ git clone git@github.com:Hjorthmedh/Snudda.git
 
 In the ```Snudda/examples/parallel``` folder run 
 ```
-Tegner_install.
+./Tegner_install.sh
 ```
 
 ## Test your Snudda installation on Tegner
