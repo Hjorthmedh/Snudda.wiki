@@ -13,7 +13,7 @@ popd
 Then to install Snudda and to compile NEURON run:
 
 ```
-sbatch Beskow_install.sh
+sbatch Beskow_install.job
 ```
 
 Setup a symbolic link to your favourite mechanisms from the ```Snudda/examples/parallel```directory:
