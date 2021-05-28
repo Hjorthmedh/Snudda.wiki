@@ -24,7 +24,7 @@ If you need to change the installation path, then you update the line:
 ```
 L=/cfs/klemming/nobackup/${USER:0:1}/$USER/local/$SNIC_RESOURCE
 ```
-which exists in ```Tegner_install.sh```, ```Miniconda_install.sh``` and ```activate_miniconda.sh```.
+which exists in ```Tegner_install.sh```, ```Miniconda_install.sh```, ```activate_miniconda.sh```, ```Tegner_runSnudda.job```.
 
 ## Test your Snudda installation on Tegner
 
