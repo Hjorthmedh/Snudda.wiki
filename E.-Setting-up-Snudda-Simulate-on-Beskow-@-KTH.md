@@ -28,3 +28,8 @@ Then to run a Snudda simulation:
 sbatch Beskow_simulate.job
 ```
 
+If you need to change the installation path, then update the line: 
+```
+L=/cfs/klemming/nobackup/${USER:0:1}/$USER/local/$SNIC_RESOURCE
+```
+which exists in ```Beskow_install.sh```, ```Miniconda_install.sh``` and ```activate_miniconda.sh```.
