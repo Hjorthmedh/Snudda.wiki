@@ -20,7 +20,7 @@ In the ```Snudda/examples/parallel``` folder run:
 ./Tegner_install.sh
 ```
 
-If you need to change the installation path, then you need to update the line: 
+If you need to change the installation path, then you update the line: 
 ```
 L=/cfs/klemming/nobackup/${USER:0:1}/$USER/local/$SNIC_RESOURCE
 ```
