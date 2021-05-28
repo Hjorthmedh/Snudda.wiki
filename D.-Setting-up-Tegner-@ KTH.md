@@ -20,6 +20,12 @@ In the ```Snudda/examples/parallel``` folder run
 ./Tegner_install.sh
 ```
 
+If you need to change the installation path, then you need to update the line: 
+```
+L=/cfs/klemming/nobackup/${USER:0:1}/$USER/local/$SNIC_RESOURCE
+```
+which exists in ```Tegner_install.sh```, ```Miniconda_install.sh``` and ```activate_miniconda.sh```.
+
 ## Test your Snudda installation on Tegner
 
 To generate a test network, in the ```Snudda/examples/parallel``` folder run:
