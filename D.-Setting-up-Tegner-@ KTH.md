@@ -15,7 +15,7 @@ or
 git clone git@github.com:Hjorthmedh/Snudda.git
 ```
 
-In the ```Snudda/examples/parallel``` folder run 
+In the ```Snudda/examples/parallel``` folder run:
 ```
 ./Tegner_install.sh
 ```
