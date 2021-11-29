@@ -57,4 +57,4 @@ You test it with:
 spack install snudda
 ```
 
-Each new version built will require an update to package.py (get MD5 hash from (pypi.org)[https://pypi.org/project/snudda/#files]).
+Each new version built will require an update to package.py (get MD5 hash from [pypi.org](https://pypi.org/project/snudda/#files)).
