@@ -5,7 +5,7 @@ Once the packaging branch is merged in, you will be able to easily distribute sn
 ```
 git clone git@github.com:Hjorthmedh/Snudda
 cd Snudda
-python3 setup.py bdist_wheel
+python3 setup.py sdist bdist_wheel
 ```
 
 This should provide you with a `.whl` file in the `dist` folder. You can install that on your own computer using
