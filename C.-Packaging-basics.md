@@ -17,7 +17,7 @@ We can use `setuptools` to package this neat collection of python files that use
 I created the file `setup.py` for you so that you can run this command to make new versions:
 
 ```
-python3 setup.py bdist_wheel
+python3 setup.py sdist bdist_wheel
 ```
 
 This will generate a **wheel** file in the `dist` folder. You'll need to register for an account on pypi. You can then use `twine` to upload it:
