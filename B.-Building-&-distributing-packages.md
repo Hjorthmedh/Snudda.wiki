@@ -26,7 +26,7 @@ Bonus tip:
 To upgrade all packages in python:
 
 ```
-pip3 list --outdated --format=freeze | grep -v '^\-e' | cut -d = -f 1  | xargs -n1 pip3 install -U
+pip3 freeze --local |sed -rn 's/^([^=# \t\\][^ \t=]*)=.*/echo; echo Processing \1 ...; pip3 install -U \1/p' |sh
 ```
 
 ## Building spack package
