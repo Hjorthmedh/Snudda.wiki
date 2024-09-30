@@ -17,7 +17,7 @@ pip3 install dist/<distribution-file.whl>
 To upload it to PyPI, use `twine`
 
 ```
-twine upload dist/<distribution-file.whl>
+twine upload --repository snudda  dist/snudda-<version>
 ```
 
 
