@@ -8,6 +8,12 @@ cd Snudda
 python3 setup.py sdist bdist_wheel
 ```
 
+Update:
+```
+pip install build
+python -m build --sdist --wheel
+```
+
 This should provide you with a `.whl` file in the `dist` folder. You can install that on your own computer using
 
 ```
