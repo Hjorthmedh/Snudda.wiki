@@ -6,6 +6,12 @@ To solve this you can use pip to install a git repository as an "editable" packa
 pip install -e .[dev]
 ```
 
+or
+
+```
+pip install -e . --no-deps
+```
+
 This will install our package with all of the extra dependencies that a package developer might need such as the tools to generate our documentation or to test or format the code.
 
 You can now be a proud user of snudda:
