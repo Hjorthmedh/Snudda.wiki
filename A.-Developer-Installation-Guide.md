@@ -6,7 +6,7 @@ To solve this you can use pip to install a git repository as an "editable" packa
 pip install -e .[dev]
 ```
 
-or
+or if you do not need the dependencies reinstalled
 
 ```
 pip install -e . --no-deps
